@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "nativewind/theme";
+
+@theme {
+    --color-primary: var(--color-primary);
+    --color-background: var(--color-background);
+}
