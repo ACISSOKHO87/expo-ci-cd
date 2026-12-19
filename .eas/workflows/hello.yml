@@ -1,0 +1,10 @@
+name: hello
+
+on:
+    push:
+        branches: ["main"] #Fires on every push to main branch
+
+jobs:
+    greet:
+        steps:
+            - run: echo "Hello, Workflows" # Any shell command works here
